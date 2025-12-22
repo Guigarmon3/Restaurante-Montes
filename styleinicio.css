@@ -1,0 +1,229 @@
+body {
+    background-color: #DBD0D0;
+    user-select: none;
+}
+.titular {
+    font-family: "Playwrite NL", cursive;
+    font-size: 10px;
+    text-align: center;
+}
+nav {
+    width: 100%;
+    margin: 0px auto;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+}
+
+html, body {
+    overflow: hidden;
+  }
+  header {
+    background-color: rgb(179, 165, 165, 0.5);
+    position: absolute;
+    width: 100%;
+    display: flex;
+    margin: -2%;
+    overflow: hidden;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+#logo {
+    align-self: center;
+    width: 200px;
+    height: 75px;
+}
+a {
+    text-decoration: underline;
+    color: #313131;
+    margin: 5px;
+    font-size: larger;
+}
+.padreup {
+    overflow-x: scroll;
+    overflow-y: hidden;
+    display: flex;
+    width: auto;
+    margin: 0 auto;
+    margin-top: 80px;
+    text-align: center;
+    margin-left: -1%;
+}
+.anuncio {
+    flex: 1 1 100%;
+    display: inline-block;
+    height: auto;
+    box-sizing: border-box;
+    margin: 10px ;
+    border-radius: 20px;
+    padding: 10px;
+    padding-bottom: 15px;
+    font-family: "Fascinate", system-ui;
+    font-weight: 400;
+    color:#2C2C2C;
+    font-style: normal;
+    background-color: rgb(124, 124, 124, 0.3);
+}
+#titularanuncio{
+    font-size: 20px;
+}
+#logo2 {
+    width: 100px;
+}
+#anuncioh2 {
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#ingrediente {
+    font-size: 10px;
+}
+.padre {
+    border-radius: 20px;
+    position: absolute;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    height: 50%;
+    width: 90%;
+    overflow: auto;
+    margin-left: 5%;
+    overflow-y: scroll;
+}
+.titular {
+    max-width: 100%;
+    box-sizing: border-box;
+    border-radius: 20px;
+    padding: 10px;
+    height: 450px;
+    padding-bottom: 15px;
+    background-color: rgb(124, 124, 124, 0.3);
+    transition: all 1s ease;
+}
+.titular:hover {
+    background-color: rgb(124, 124, 124, 0.8);
+}
+
+#portada {
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+}
+#titulotop {
+    font-family: "Playwrite NL", cursive;
+    margin-top: -5px;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: -10px;
+    text-decoration: underline;
+}
+footer {
+    background-color: rgb(179, 165, 165, 0.5);
+    width: 100%;
+    height: 70px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    text-align: center;
+    justify-content: space-between;
+}
+.contactos {
+    margin-bottom: -20px;
+    font-weight: bolder;
+    justify-content: space-evenly;
+    display: flex;
+}
+@media only screen and (min-width: 576px){
+    .padrefin {
+        display: flex;
+        margin-left: 3%;
+    }
+    .padreup {
+        margin: 0 auto;
+        margin-top: 6%;
+        text-align: center;
+        overflow-x: hidden;
+        overflow-y: hidden;    
+        flex: 1;
+        display: block;
+        margin-left: 70%;
+    }
+    #titulotop {
+        display: none;
+    }
+    .anuncio {
+        display: block;
+        width: 400px;
+        margin: 0px auto;
+        margin-top: 15px;
+        margin-bottom: 10px;
+        box-shadow: 10px 10px 0px darkgrey;
+    }
+    .padre {
+        margin-left: -2%;
+        border-radius: 20px;
+        position: absolute;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 20px;
+        height: 78%;
+        width: 100%;
+        overflow: auto;
+        margin-top: 6.2%;
+        justify-content: center;
+        padding-right: 20px;
+    }
+    #anuncioh2 {
+        font-size: 20px;
+    }
+    #titularanuncio {
+        font-size: 25px;
+    }
+    #logo2 {
+        width: 300px;
+    }
+    .padre {
+        flex: 2;
+        width: 70%;
+    }
+    #ingredientes {
+        font-size: 15px;
+    }
+    .titular {
+        max-width: 100%;
+        box-sizing: border-box;
+        border-radius: 20px;
+        padding: 10px;
+        padding-bottom: 15px;
+        background-color: rgb(124, 124, 124, 0.3);
+        transition: all 1s ease;
+    }
+    header {
+        text-align: center;
+        justify-content: space-between;
+        padding:40px;
+        padding-top: 60px;
+        height: 50px;
+    }
+    
+    #logo {
+        margin: 0px auto;
+        width: 300px;
+        height: auto;
+        margin-left: 20%;
+    }
+    nav {
+        flex: 5;
+        margin-left: -20%;
+    }
+    nav a {
+        margin: 10px;
+        font-weight: bolder;
+        font-size: 30px;
+        transition: all 0.3s ease;
+    }
+    nav a:hover {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+}
