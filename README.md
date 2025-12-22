@@ -1,37 +1,38 @@
-🍽 Página de inicio
+# 🍽 Web Restaurante Gourmet – Proyecto 1ª EV
 
-    La portada da la bienvenida con el mensaje “Abrimos las puertas” y el lema “Un rincón de placer en cada plato”, destacando además una mención tipo Bib Gourmand como primer restaurante valenciano premiado.
+Aplicación web que simula la carta digital de un restaurante gastronómico, con una portada muy visual, catálogo de platos por categorías, sistema de registro de usuarios y página de contacto para clientes.
 
-​
+---
 
-Se muestran platos TOP como Pluma Ibérica, Rabe Sapito, Pulpo Afeira, Filloas, Buñuelos de bacalao o Secreto ibérico, cada uno con una breve lista de ingredientes, junto a bebidas con nombres desenfadados como “Jagger Bomb” o “Cervezica fresquita”.
+## 🏠 Página de inicio
 
-    ​
+- Mensaje de bienvenida con el lema **“Un rincón de placer en cada plato”** y referencia a un restaurante premiado tipo Bib Gourmand.  
+- Sección de “Platos TOP” con fotos e ingredientes de elaboraciones como Pluma Ibérica, Rabe Sapito, Pulpo Afeira, Filloas, Buñuelos de bacalao, Secreto ibérico y bebidas como “Jagger Bomb” o “Cervezica fresquita”.  
 
-📚 Catálogo de categorías
+---
 
-    La sección de categorías funciona como un índice visual de menús, donde se agrupan las propuestas por tipo de comida (por ejemplo, comidas y cenas de distintos días, opciones keto o vegetarianas), apoyándose en fotos de los platos.
+## 📚 Categorías de menús
 
-​
+- Página de categorías que actúa como catálogo visual de la oferta del restaurante: comidas y cenas de distintos días, menús keto, vegetarianos y otras opciones organizadas por tipo.  
+- Cada tarjeta muestra una imagen del plato y enlaza a la información asociada, permitiendo navegar por los menús de forma rápida e intuitiva.  
 
-Cada tarjeta de categoría enlaza con más detalles del menú correspondiente, facilitando que el usuario navegue de forma intuitiva según sus gustos o necesidades.
+---
 
-    ​
+## 📝 Registro de usuarios
 
-📝 Registro de usuarios
+- Formulario de registro para que el cliente pueda crear su cuenta introduciendo sus datos básicos.  
+- Maquetación con CSS propio para mantener una estética homogénea con el resto del sitio y una experiencia de uso clara y moderna.  
 
-    La página de registro incluye un formulario para que el cliente cree su cuenta, introduciendo datos básicos que podrían usarse para gestionar reservas, preferencias o promociones del restaurante.
+---
 
-​
+## 📩 Página de contacto
 
-El formulario está maquetado con estilos propios en su CSS, manteniendo una estética coherente con el resto de la web y una experiencia de uso clara.
+- Formulario de contacto para enviar consultas, sugerencias o peticiones directamente al restaurante desde la web.  
+- Espacio pensado para datos de localización y atención al cliente, convirtiendo la página en un punto central de información para los visitantes.  
 
-    ​
+---
 
-📩 Contacto con el restaurante
+## 🛠 Tecnologías utilizadas
 
-    La sección de contacto ofrece un formulario donde el usuario puede enviar dudas, sugerencias o peticiones directamente al local desde la propia web.
-
-​
-
-Junto al formulario se reserva espacio para información básica de localización y atención al cliente, consolidando la web como punto central de información del restaurante.
+- **HTML5** para la estructura de las páginas (inicio, categorías, registro y contacto).  
+- **CSS3** mediante varias hojas de estilos dedicadas a cada sección, cuidando la parte visual y la experiencia de usuario.
