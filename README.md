@@ -2,6 +2,26 @@
 
 Aplicación web que simula la carta digital de un restaurante gastronómico, con una portada muy visual, catálogo de platos por categorías, sistema de registro de usuarios y página de contacto para clientes.
 
+## 🚀 Cómo verlo
+
+No necesita instalación ni servidor: abre `index.html` en el navegador (doble clic o «Abrir con»). Desde la barra de navegación se accede a **Registro**, **Menús** y **Contacto**.
+
+Las páginas son estáticas: el formulario de registro y la página de contacto son maquetas de interfaz y no envían datos a ningún servidor. Las tarjetas de menús enlazan a `registro.html`.
+
+## 📁 Estructura
+
+```
+index.html          portada y Platos TOP
+categorias.html     carta por tipos de menú
+registro.html       formulario de registro
+contacto.html       datos de contacto
+styleinicio.css     estilos de la portada
+stylecategorias.css estilos de la carta
+styleregistro.css   estilos del registro
+stylecontacto.css   estilos de contacto
+img/                fotografías de platos y logotipo
+```
+
 ---
 
 ## 🏠 Página de inicio
