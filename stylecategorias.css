@@ -64,18 +64,18 @@ a {
     border-radius: 20px;
     text-decoration: none;
 }
-#dia h1 {
+.dia h1 {
     border: 1px solid;
     font-size:medium;
 }
 
-#dia {
+.dia {
     display: flex;
     align-items: center;
     width: 100%;
     height: 100%;
 }
-#img {
+.img {
     width: 150px;
     height: 100px;
 }
@@ -148,7 +148,7 @@ article img {
         padding-left: 20px;
         padding-right: 20px;
     }
-    #dia {
+    .dia {
         text-align: center;
         margin: 0px auto;
         justify-content: center;
@@ -161,7 +161,7 @@ article img {
         width: 350px;
         height: 100px;
     }
-    #titmenu {
+    .titmenu {
         font-size: 40px;
         margin-bottom: -20px;
     }
